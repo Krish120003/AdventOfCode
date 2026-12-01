@@ -28,7 +28,7 @@ PROD = """
 """
 
 x = TEST
-x = PROD
+# x = PROD
 x = x.strip("\n")
 
 # Data in differnt formats for quick access
@@ -72,8 +72,8 @@ for i in range(0,len(lines)-1):
 # print(bs)
 # print(len(bs))
 # print(s)
-
-print(g)
+from pprint import pprint
+pprint(g)
 
 from functools import cache
 
